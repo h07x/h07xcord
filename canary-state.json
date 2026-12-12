@@ -1,0 +1,19 @@
+{
+  "checkedAt": "2026-12-12T02:36:44.425Z",
+  "desktop": {
+    "win": "0.0.316",
+    "osx": "0.0.1428",
+    "linux": "1.0.2578"
+  },
+  "web": {
+    "scripts": 305,
+    "buildId": "694149",
+    "markers": {
+      "webpackChunks": true,
+      "react": true
+    },
+    "wasmChunks": [
+      "libdiscore-wasm-fetch"
+    ]
+  }
+}
